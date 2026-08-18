@@ -1,5 +1,6 @@
-export const TMDB_KEY = 'enter_TMDB_api_key' // get tmdb api key free at https://www.themoviedb.org/settings/api
-export const EMBED_API_KEY = 'enter_NexStream_api_key' // get movie api key at https://api.codespecters.com/api
+export const TMDB_KEY = 'enter_TMDB_api_key'66f6cfdc127d09c380ae4ecdf1e76f18
+
+export const EMBED_API_KEY = 'enter_NexStream_api_key'nx_b3d491b0eb2cbccdbb53a14410fb3918
 export const EMBED_BASE = 'https://api.codespecters.com'
 export const IMG_BASE = 'https://image.tmdb.org/t/p/w300'
 export const IMG_BASE_LG = 'https://image.tmdb.org/t/p/w780'
